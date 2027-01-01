@@ -47,6 +47,7 @@ Your accent, the words you use and your user name can still give you away. Only 
 
 - **Delay:** others hear you about 0.3 to 0.4 seconds later.
 - **Clarity:** some words get less clear, more so with a strong accent.
+- **Language:** it works best in English. Other languages work too, but can get an English accent and be harder to understand.
 - **Processor:** the app runs on your processor, not on your graphics card. On our test PC, with a fast gaming processor, it was busy about 10% of the time. We have not measured the effect on FPS yet.
 
 ## How you will set it up
