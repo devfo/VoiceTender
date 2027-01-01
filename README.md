@@ -86,7 +86,7 @@ The app must be running and sending. While it is closed or silent, programs set 
 
 ## Licenses
 
-The voice model is [MeanVC2](https://huggingface.co/moonbox-dev/MeanVC2-ONNX) (Apache License 2.0). The voice is made from recordings of [CMU ARCTIC](http://www.festvox.org/cmu_arctic/) (speaker "bdl", free to use). Extra hiding was trained with [LibriSpeech](https://www.openslr.org/12) (CC BY 4.0) and the Piper voice "norman" (public domain). The full list is in the app under "About".
+The licenses of everything inside are in the app, under "About".
 
 ---
 
