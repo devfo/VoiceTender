@@ -14,7 +14,7 @@ VoiceTender is a small Windows app that changes your voice before it reaches you
 > [!WARNING]
 > **Use at your own risk.** Your voice becomes harder to match, but you are not anonymous. No one can promise that every game or anti-cheat allows voice changers, so check the rules first. You alone decide to use it, and you carry the risk.
 
-![The Voice page of VoiceTender while the changed voice is going out, with the choice of voice, extra hiding and speed](images/voice.png)
+![The Voice page of VoiceTender while the changed voice is going out, with extra hiding and the choice of speed](images/voice.png)
 
 ![The Apps page of VoiceTender, with a choice between changed voice and real voice for each program](images/apps.png)
 
@@ -25,7 +25,7 @@ VoiceTender is a small Windows app that changes your voice before it reaches you
 When you talk, the app turns your voice into another one and sends it to a virtual microphone. In each game or program you pick that microphone once, and it hears the changed voice.
 
 - **Choose per program:** for example the changed voice in your games and your real voice in TeamSpeak, or the other way round.
-- **Two voices, three speeds:** listen to yourself live, or record 8 seconds and compare every version.
+- **Three speeds:** listen to yourself live, or record 8 seconds and compare every version.
 - **Extra hiding:** learns your voice once, in 40 seconds, and makes it harder to match. It is on from the start.
 - **One bar that tells you what goes out:** it turns orange when it sees a program using your normal microphone although you chose the changed voice.
 - **Silent when in doubt:** the app starts silent. If something fails, it stops sending and never switches to your real voice.
@@ -34,14 +34,20 @@ When you talk, the app turns your voice into another one and sends it to a virtu
 
 ## How well it hides your voice
 
-It helps, but it does not make you anonymous. We tested it against a program that compares voices. The attacker had about 30 seconds of the real voice, used the same voice changer, and had to find the right person among 15 people.
+It helps, but it does not make you anonymous. How much it helps depends on whether someone has a recording of your real voice, for example from a video, a call or a voice message.
 
-| | Right person found |
-| --- | --- |
-| Without extra hiding | 87% |
-| With extra hiding | about half the time |
+- **Nobody has a recording of your real voice:** there is nothing to compare with, so the sound of your voice doesn't lead to you.
+- **Someone has recordings and compares them directly with your changed voice:** in our test, the right person out of 24 was found 8% of the time with extra hiding. Guessing gives 4%.
+- **Someone has recordings and changes them with VoiceTender as well:** they install the app, change the recordings of your real voice with it and compare the result with your changed voice. This is the hardest case:
 
-Your accent, the words you use and your user name can still give you away. Only saying nothing is fully safe.
+| Recordings of the real voice | Without extra hiding | With extra hiding | Guessing |
+| --- | --- | --- | --- |
+| About 15 seconds (24 people) | 59% found | 26% found | 4% |
+| About one minute (second test, 15 people) | 87% found | 47% found | 7% |
+
+People and programs can also notice that two recordings with the changed voice come from the same person. Extra hiding makes that harder, but doesn't stop it.
+
+Your name, your accent, how you talk and what you say can give you away in every case. Only saying nothing is fully safe.
 
 ## What to expect
 
@@ -80,7 +86,7 @@ The app must be running and sending. While it is closed or silent, programs set 
 
 ## Licenses
 
-The voice model is [MeanVC2](https://huggingface.co/moonbox-dev/MeanVC2-ONNX) (Apache License 2.0). Voice 2 and extra hiding are made from the Piper voice "ryan" (CC BY-NC-SA, not for sale). The full list is in the app under "About".
+The voice model is [MeanVC2](https://huggingface.co/moonbox-dev/MeanVC2-ONNX) (Apache License 2.0). The voice is made from recordings of [CMU ARCTIC](http://www.festvox.org/cmu_arctic/) (speaker "bdl", free to use). Extra hiding was trained with [LibriSpeech](https://www.openslr.org/12) (CC BY 4.0) and the Piper voice "norman" (public domain). The full list is in the app under "About".
 
 ---
 
