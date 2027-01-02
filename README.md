@@ -54,7 +54,7 @@ Your name, your accent, how you talk and what you say can give you away in every
 - **Delay:** others hear you about 0.3 to 0.4 seconds later.
 - **Clarity:** some words get less clear, more so with a strong accent.
 - **Language:** it works best in English. Other languages work too, but can get an English accent and be harder to understand.
-- **Processor:** the app runs on your processor, not on your graphics card. On our test PC, with a fast gaming processor, it was busy about 10% of the time. We have not measured the effect on FPS yet.
+- **Processor:** the app runs on your processor, not on your graphics card. On our test PC, with a fast gaming processor, it was busy about 10% of the time. In a short test on the same PC, Counter-Strike 2 ran about 1% slower with VoiceTender (698 FPS without it, 692 and 689 with it). On slower PCs it can be more.
 
 ## How you will set it up
 
@@ -75,7 +75,7 @@ The app must be running and sending. While it is closed or silent, programs set 
 
 ## Privacy
 
-- The current version never goes online. It has no account, no ads and no tracking.
+- VoiceTender only goes online for updates. It has no account, no ads and no tracking, and your voice never leaves your PC through it, except as the changed voice in the programs you choose.
 - Your recordings are never saved. Your settings, your calibration and a log without sound stay on your PC.
 - The calibration file describes your real voice. Keep it private and don't send it to anyone.
 - The app only looks at which programs use a microphone or play into the virtual one. It never touches a game or its files.
@@ -86,7 +86,7 @@ The app must be running and sending. While it is closed or silent, programs set 
 
 ## Licenses
 
-The licenses of everything inside are in the app, under "About".
+The voice conversion uses [MeanVC2](https://github.com/ASLP-lab/MeanVC2) (Apache License 2.0). The licenses of everything inside are in the app, under "About".
 
 ---
 
